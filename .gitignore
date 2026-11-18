@@ -1,0 +1,19 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Database and vector storage
+chroma_db/
+chroma_db_backup/
+*.db
+
+# Backup and testing files
+app_backup*.py
+test_gemini.py

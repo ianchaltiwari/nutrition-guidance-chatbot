@@ -1,0 +1,31 @@
+# Vitamins and Minerals
+
+Vitamins and minerals are micronutrients required by the body in relatively small amounts. They support growth, development, and normal body functions.
+
+## Vitamins
+
+Vitamins help the body perform many important functions.
+
+- Vitamin A supports normal vision and immune function. Sources include carrots, sweet potatoes, eggs, and dairy products.
+- Vitamin B vitamins help the body use energy from food and support other body functions. Sources include whole grains, pulses, eggs, and dairy products.
+- Vitamin C supports collagen formation and helps the body absorb iron from plant foods. Sources include oranges, guavas, tomatoes, and peppers.
+- Vitamin D helps the body absorb calcium and supports bone health. Sources include certain foods and sunlight-triggered production in the skin.
+- Vitamin E helps protect cells from oxidative damage. Sources include nuts, seeds, and vegetable oils.
+- Vitamin K supports normal blood clotting and bone health. Sources include green leafy vegetables.
+
+## Minerals
+
+Minerals are important for bones, muscles, nerves, and other body functions.
+
+- Calcium supports bones and teeth. Sources include milk, curd, paneer, and some green vegetables.
+- Iron helps the body produce haemoglobin, which carries oxygen in the blood. Sources include lentils, beans, meat, and iron-fortified foods.
+- Potassium supports normal muscle and nerve function. Sources include potatoes, bananas, beans, and vegetables.
+- Zinc supports immune function and wound healing. Sources include pulses, nuts, seeds, dairy products, and meat.
+
+## Healthy Eating
+
+Eating a variety of fruits, vegetables, whole grains, pulses, nuts, seeds, and other nutritious foods can help provide different vitamins and minerals.
+
+## Important Note
+
+Vitamin and mineral requirements vary by age and individual health. Supplements are not necessary for everyone and should be used with appropriate professional advice when needed. This information is for general educational purposes only.
