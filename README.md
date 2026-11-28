@@ -1,11 +1,13 @@
 # Nutrition Guidance Chatbot
 
 ## About the Project
+
 The Nutrition Guidance Chatbot is a Retrieval-Augmented Generation (RAG) based application that provides general nutrition information using a predefined nutrition knowledge base.
 
-It uses semantic search to retrieve relevant information and Google Gemini API to generate easy-to-understand responses based on the retrieved content.
+It uses semantic search to retrieve relevant information and the Google Gemini API to generate easy-to-understand responses based on the retrieved content.
 
 ## Features
+
 - Provides general nutrition guidance.
 - Uses RAG architecture for context-based responses.
 - Retrieves relevant information using Hugging Face embeddings.
@@ -16,7 +18,8 @@ It uses semantic search to retrieve relevant information and Google Gemini API t
 - Handles API errors such as quota limits and server unavailability.
 
 ## Technologies Used
-- Python
+
+- Python 3.11
 - Streamlit
 - LangChain
 - Google Gemini API
@@ -35,12 +38,17 @@ nutrition_chatbot/
 │   ├── proteins.txt
 │   ├── carbohydrates.txt
 │   ├── fats.txt
-│   ├── vitamines_minerals.txt
+│   ├── vitamins_minerals.txt
 │   └── hydration.txt
+│
+├── screenshots/
+│   ├── 01_home_page.png
+│   ├── 02_successful_qa.png
+│   ├── 03_out_of_scope.png
+│   └── 04_chat_history.png
 │
 ├── app.py
 ├── requirements.txt
-├── .env
 ├── .gitignore
 └── README.md
 ```
@@ -50,8 +58,8 @@ nutrition_chatbot/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd nutrition_chatbot
+git clone https://github.com/ianchaltiwari/nutrition-guidance-chatbot.git
+cd nutrition-guidance-chatbot
 ```
 
 ### 2. Create a Virtual Environment
@@ -62,7 +70,7 @@ python -m venv .venv
 
 ### 3. Activate the Virtual Environment
 
-For Windows:
+For Windows PowerShell:
 
 ```powershell
 .venv\Scripts\Activate.ps1
@@ -84,6 +92,8 @@ GEMINI_API_KEY=your_api_key_here
 
 Replace `your_api_key_here` with your own Gemini API key.
 
+**Important:** Never upload your `.env` file or share your API key publicly.
+
 ### 6. Run the Application
 
 ```bash
@@ -98,16 +108,32 @@ The application will open in your web browser.
 2. The text is divided into smaller chunks.
 3. Hugging Face generates embeddings for the chunks.
 4. ChromaDB stores the embeddings and related metadata.
-5. The user's question is used to retrieve relevant information.
+5. The user's question is used to retrieve relevant information through similarity search.
 6. Retrieved context is sent to the Gemini API.
 7. Gemini generates a response based on the available context.
 8. The answer and its sources are displayed in Streamlit.
 9. Conversation history is stored in SQLite.
 
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/01_home_page.png)
+
+### Successful Question and Answer
+![Successful Q&A](screenshots/02_successful_qa.png)
+
+### Out-of-Scope Question
+![Out-of-Scope Response](screenshots/03_out_of_scope.png)
+
+### Chat History
+![Chat History](screenshots/04_chat_history.png)
+
 ## Limitations
+
 - Responses depend on the information available in the knowledge base.
 - Gemini API availability and usage quotas may affect response generation.
 - The chatbot provides general educational information and does not replace professional medical advice.
 
 ## Author
+
 Developed as an MCA academic project.
